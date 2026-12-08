@@ -41,7 +41,7 @@ Templates are in `scripts/build.mjs`; styles in `public/styles.css` and `public/
 
 ## Hosting and checks
 
-The site is published on GitHub Pages at https://mimran34250-ai.github.io/mimran.github.io/ from `mimran34250-ai/mimran.github.io`. The manual `.github/workflows/pages.yml` workflow builds the production site; its current base path is `/mimran.github.io`. `PUBLIC_RELEASE=1` enables indexing and requires `SITE_URL` to be an HTTPS origin. `BASE_PATH` supports a project path such as `/portfolio`; root-domain hosts leave it empty. See `HOSTING.md` for the recorded release details and update steps.
+The site is published on GitHub Pages at https://mimran-portfolio.github.io/mimran.github.io/ from `mimran-portfolio/mimran.github.io`. The manual `.github/workflows/pages.yml` workflow builds the production site; its current base path is `/mimran.github.io`. `PUBLIC_RELEASE=1` enables indexing and requires `SITE_URL` to be an HTTPS origin. `BASE_PATH` supports a project path such as `/portfolio`; root-domain hosts leave it empty. See `HOSTING.md` for the recorded release details and update steps.
 
 `npm run test:deployment` checks root/subfolder builds, links, canonical URLs, search URLs, sitemap and withdrawn-file cleanup. It restores the local noindex build. `npm run check` validates the current output.
 
