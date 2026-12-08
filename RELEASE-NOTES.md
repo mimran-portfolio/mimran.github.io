@@ -17,7 +17,7 @@ Preserved owner decisions: blue replaces green; expanded 17-case scope; only two
 
 ## Preview and publication
 
-At the owner's direction, the project was published to `mimran34250-ai/mimran.github.io` on GitHub Pages. The successful Actions deployment is based on commit `7628b8d99e06952bbee5256a8e3bdb5e6b6630f9` and is available at https://mimran34250-ai.github.io/mimran.github.io/. The repository contains the site project and source needed to rebuild it; original client documents, customer screenshots, budgets, archive files and private review records remain excluded.
+At the owner's direction, the project was published to `mimran-portfolio/mimran.github.io` on GitHub Pages. After the account rename, the successful Actions deployment published the site at https://mimran-portfolio.github.io/mimran.github.io/. The repository contains the site project and source needed to rebuild it; original client documents, customer screenshots, budgets, archive files and private review records remain excluded.
 
 Publication does not independently establish permissions for selected client material, attribution, film/audio rights or third-party imagery. Audit scores are laboratory observations, not WCAG certification or field Core Web Vitals.
 
