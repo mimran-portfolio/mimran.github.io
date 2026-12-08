@@ -1,17 +1,12 @@
 # Hosting the portfolio
 
-Checked 6 December 2026. This static site needs no paid backend or AI subscription to run.
+Checked 8 December 2026. This static site needs no paid backend or AI subscription to run. GitHub Pages is now the active host.
 
 ## GitHub Pages — recommended
 
-Pages is available for public repositories on GitHub Free. Upload only the reviewed `portfolio` project; repository contents will be public. Keep the private review bundle and Downloads originals out. [Official availability and limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
+The live repository is `mimran34250-ai/mimran.github.io`; its GitHub Pages source is **GitHub Actions**. The successful `Publish portfolio to GitHub Pages` run published commit `7628b8d99e06952bbee5256a8e3bdb5e6b6630f9` at https://mimran34250-ai.github.io/mimran.github.io/. Because the account is `mimran34250-ai` and the repository is `mimran.github.io`, this is a project site and its address includes `/mimran.github.io/`. GitHub Pages availability and limits are documented [here](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
-1. Create a public repository, for example `portfolio`, in your chosen GitHub account.
-2. Upload the source including `.github/workflows/pages.yml`, `package.json`, `package-lock.json`, `scripts`, `src`, `data` and `public`. Exclude `.git`, `node_modules`, `.sites-runtime` and private evidence. The workflow generates `dist`.
-3. In **Settings → Pages**, choose **GitHub Actions** as the build source.
-4. After reviewing the displayed cases, open **Actions → Publish portfolio to GitHub Pages → Run workflow**.
-5. The deployment shows the actual URL. A project repo normally uses `https://YOUR-ACCOUNT.github.io/portfolio/`; an account-site repo uses `https://YOUR-ACCOUNT.github.io/`. These are examples, not claimed live URLs.
-6. For updates, edit the source and run the workflow again. Add a `push` trigger later if you want automatic publishing from a release branch.
+For updates, edit the source and run **Actions → Publish portfolio to GitHub Pages → Run workflow** again. The workflow is manual by design.
 
 The workflow installs pinned dependencies, obtains the Pages origin and base path, builds, checks and uploads only `dist/`. It uses the built-in GitHub token; no credential belongs in source. [Official custom workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
@@ -29,4 +24,5 @@ The connected Sites tools offer a separate hosting workflow. This project has no
 
 ## Verify the real deployment
 
-On the actual domain, check direct case URLs, search, gallery loading, contact links, mobile layout and social previews. Confirm the sitemap and canonical links use that domain. No host account or public repository has been created by this package.
+On the live site, direct case URLs, search, gallery loading, contact links and the deployed By RAYA page were checked after publishing. For future changes, also check mobile layout and social previews; confirm the sitemap and canonical links use the active domain. The successful Actions run is the deployment record.
+

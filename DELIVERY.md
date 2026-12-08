@@ -38,6 +38,7 @@ The independent detailed source/evidence/review material is in the separate `Por
 
 ## Publication and permissions
 
-This package builds in local review mode with `noindex,nofollow`. That does not restrict access if somebody uploads it. Keep it private until you approve the public domain and the selected client work, role attribution, third-party/editorial/mockup imagery and Vemoo film/audio permissions. The preview itself uses supplied contact links. It sends no contact data from a server; the project brief only opens an email draft or copies text.
+The owner directed public release on GitHub Pages on 8 December 2026. The live site is https://mimran34250-ai.github.io/mimran.github.io/, in https://github.com/mimran34250-ai/mimran.github.io. The deployment was built by the `Publish portfolio to GitHub Pages` Actions workflow from commit `7628b8d99e06952bbee5256a8e3bdb5e6b6630f9`. Local builds still use `noindex,nofollow`; this is not access control. Public release does not independently verify client permissions, role attribution, third-party/editorial/mockup imagery or Vemoo film/audio permissions. The private review bundle and source documents are excluded from the repository. The preview itself uses supplied contact links. It sends no contact data from a server; the project brief only opens an email draft or copies text.
 
-For a public GitHub Pages build, use the manual workflow in `.github/workflows/pages.yml` after approval. Review its GitHub Actions major-tag pins before enabling it publicly. See `HOSTING.md` for setup and `RELEASE-NOTES.md` for rollback.
+For updates, edit the project and run `.github/workflows/pages.yml` manually. GitHub Pages uses the **GitHub Actions** source and publishes the project path `/mimran.github.io`. See `HOSTING.md` for the recorded setup and `RELEASE-NOTES.md` for rollback.
+

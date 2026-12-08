@@ -1,6 +1,6 @@
 # Muhammad Imran — selected work
 
-Refined release · 6 December 2026. A responsive portfolio with 17 selected cases, 23 pages plus a custom 404, and a soft cobalt-blue accent. Source documents and owner-only research stay outside this project.
+Published release · 8 December 2026. A responsive portfolio with 17 selected cases, 23 pages plus a custom 404, and a soft cobalt-blue accent. Source documents and owner-only research stay outside this project.
 
 ## Open the preview
 
@@ -41,16 +41,17 @@ Templates are in `scripts/build.mjs`; styles in `public/styles.css` and `public/
 
 ## Hosting and checks
 
-See `HOSTING.md` for GitHub Pages and Cloudflare Pages. The prepared workflow is `.github/workflows/pages.yml`; it runs manually. `PUBLIC_RELEASE=1` enables indexing and requires `SITE_URL` to be an HTTPS origin. `BASE_PATH` supports a project path such as `/portfolio`; root-domain hosts leave it empty.
+The site is published on GitHub Pages at https://mimran34250-ai.github.io/mimran.github.io/ from `mimran34250-ai/mimran.github.io`. The manual `.github/workflows/pages.yml` workflow builds the production site; its current base path is `/mimran.github.io`. `PUBLIC_RELEASE=1` enables indexing and requires `SITE_URL` to be an HTTPS origin. `BASE_PATH` supports a project path such as `/portfolio`; root-domain hosts leave it empty. See `HOSTING.md` for the recorded release details and update steps.
 
 `npm run test:deployment` checks root/subfolder builds, links, canonical URLs, search URLs, sitemap and withdrawn-file cleanup. It restores the local noindex build. `npm run check` validates the current output.
 
 ## Review status
 
-This is a complete runnable local review package; no public deployment is claimed. The supplied brief calls for owner review before public launch. Remaining attribution and client-display items are in the separate `portfolio-review` bundle. Three additional proposals with unclear personal attribution remain there instead of appearing as claimed client work. Never upload that private bundle to a public repository.
+The owner directed publication to the public repository above on 8 December 2026. The private `Portfolio_Review_Dossier` and source documents remain outside the public repository. Three additional proposals with unclear personal attribution remain in the private review bundle instead of appearing as claimed client work. Publication reflects the owner's instruction; it is not independent confirmation of client permissions or third-party rights.
 
 Default builds use noindex/nofollow, which is not access control. Keep drafts local or behind authentication. No invented results, testimonials or contact delivery are presented.
 
 See `checks.json`, `deployment-checks.json` and the separate QA report for performed checks and limits. Measured Lighthouse results are in the separate private QA bundle and DELIVERY.md. They are lab results, not screen-reader certification or real-device Safari/Firefox testing. Library notices are in `public/THIRD_PARTY_NOTICES.txt`; the supplied Manrope license is retained with the font. Brand artwork retains its respective owners' rights.
 
-See `RELEASE-NOTES.md` for recovery/refinements and rollback, and `MOTION-AND-DESIGN.md` for the interaction inventory and fallbacks.
+See `RELEASE-NOTES.md` for recovery, publication and rollback, and `MOTION-AND-DESIGN.md` for the interaction inventory and fallbacks.
+

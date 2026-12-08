@@ -1,4 +1,4 @@
-# Portfolio refinement release — 8 December 2026
+# Portfolio publication release — 8 December 2026
 
 ## Recovered rather than replaced
 
@@ -17,9 +17,9 @@ Preserved owner decisions: blue replaces green; expanded 17-case scope; only two
 
 ## Preview and publication
 
-This is a local review release, not a claim of a public deployment. `dist` deliberately uses noindex and does not assume a final domain. Original client documents, customer screenshots, budgets, archive files and private review records are excluded from the website project.
+At the owner's direction, the project was published to `mimran34250-ai/mimran.github.io` on GitHub Pages. The successful Actions deployment is based on commit `7628b8d99e06952bbee5256a8e3bdb5e6b6630f9` and is available at https://mimran34250-ai.github.io/mimran.github.io/. The repository contains the site project and source needed to rebuild it; original client documents, customer screenshots, budgets, archive files and private review records remain excluded.
 
-Public release still needs owner approval for the selected client material, role/attribution wording, film/audio rights and final hosting/domain. Audit scores are laboratory observations, not WCAG certification or field Core Web Vitals.
+Publication does not independently establish permissions for selected client material, attribution, film/audio rights or third-party imagery. Audit scores are laboratory observations, not WCAG certification or field Core Web Vitals.
 
 ## Rollback
 
@@ -29,4 +29,5 @@ Public release still needs owner approval for the selected client material, role
 4. Deploy the resulting `dist` using the host's normal versioned deployment, or restore its previous successful deployment.
 5. Verify direct case links, search, gallery assets, contact destinations, robots and canonical URLs on that actual host.
 
-For local source rollback, the recovered v2 snapshot is retained in this workspace's private backup and commit `6eb7420`. Restore into a separate directory; do not reset over uncommitted work. No production rollback was exercised because no public deployment occurred.
+For local source rollback, the recovered v2 snapshot is retained in this workspace's private backup and commit `6eb7420`. Restore into a separate directory; do not reset over uncommitted work. The published site can be rolled back by rerunning the workflow from a prior reviewed commit or reverting the repository to its prior published source.
+
