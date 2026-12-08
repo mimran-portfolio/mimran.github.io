@@ -1,0 +1,43 @@
+# Local release candidate — 8 December 2026
+
+## What is included
+
+The recovered portfolio is preserved and refined as an actual static site. It contains **17 distinct case studies**, plus Home, Work, About, Services, Experience and Contact routes, with a custom 404 page. The case list covers By RAYA, Xcentric, ORKA Furniture, Little Family, Vemoo, NAYAB, Root & Remedy, Kurtlar, Mumtaz Skin, Clazona Beauty, MomSa, NumNumm, Digitale Ventures, IK Group, WoodWorth Furniture, TMG Interior & Branding and Dunya News.
+
+The blue direction and later approved content remain intact. New work adds a real-work hero selector with restrained motion, better process storytelling, By RAYA/Vemoo brand guide viewers, larger labels, and mobile gallery navigation. Search, filters, saved work, case routes, Vemoo film and the email-draft brief flow remain functional.
+
+## Run locally
+
+1. On Windows, double-click `START-PREVIEW.cmd`.
+2. Open `http://127.0.0.1:4173/`.
+3. Keep its terminal window open while viewing. Press Ctrl+C to stop the server.
+
+Node.js 22+ is needed to rebuild. To edit and verify:
+
+```text
+npm ci --ignore-scripts
+npm run build
+npm run check
+npm run test:deployment
+```
+
+`npm run test:deployment` builds both root and `/portfolio` release paths, checks generated links and metadata, then restores the local noindex build. No production deployment has happened.
+
+## Verification results
+
+- 23 substantive routes plus the 404 are generated; all HTML pages have a unique title, one H1, descriptive metadata and a skip link.
+- `npm run check`: 734 internal references and 59 image elements checked; no failures. The 1.75MB initial JavaScript is **21.8 KB gzip**, the separately loaded gallery code is 17.4 KB gzip, total CSS is 16.1 KB gzip, and public WebP assets total 2.89 MB.
+- `npm run test:deployment`: root and `/portfolio` release builds, canonical URLs, search URLs, sitemap, and stale-file cleanup passed.
+- Lighthouse 13.7 mobile, three runs each: Home performance median **99**, Work median **97**; By RAYA median **97** in a prior three-run set. Home desktop performance **100**. After refinement, sampled accessibility, best-practices and desktop/home scores were 100; local SEO is **66 because this review build intentionally sets noindex**.
+- Across the mobile 412px Lighthouse runs, Home LCP was 1.36–1.51s, Work was 1.52–2.05s; fixed Work CLS was 0 in all three repeat runs. These are emulated lab results, not real-user Core Web Vitals.
+- Fresh responsive checks cover Home, Work, About and Services at widths 320, 375, 390, 430, 768, 1024, 1280, 1440 and 1920 CSS pixels: no horizontal overflow or missing visible images in the checked views.
+- Local HTTP checks cover all generated routes, 404, HEAD/GET, malformed URLs, path traversal, methods and video byte ranges. Security review found zero npm advisories across 33 resolved packages and no matches in its targeted secret scan.
+- Keyboard checks covered the mobile menu and focus wrap, search and Escape return, Work search/filter/query/back/reset/sort, hero project selection and the By RAYA guide viewer at mobile width.
+
+The independent detailed source/evidence/review material is in the separate `Portfolio_Review_Dossier.zip` deliverable. Physical iOS/Android, Safari/Firefox, screen-reader, 200/400% zoom, live reduced-motion preference, full offline/no-JavaScript interaction, and host-level deployment tests were not completed. Lighthouse accessibility does not certify WCAG conformance.
+
+## Publication and permissions
+
+This package builds in local review mode with `noindex,nofollow`. That does not restrict access if somebody uploads it. Keep it private until you approve the public domain and the selected client work, role attribution, third-party/editorial/mockup imagery and Vemoo film/audio permissions. The preview itself uses supplied contact links. It sends no contact data from a server; the project brief only opens an email draft or copies text.
+
+For a public GitHub Pages build, use the manual workflow in `.github/workflows/pages.yml` after approval. Review its GitHub Actions major-tag pins before enabling it publicly. See `HOSTING.md` for setup and `RELEASE-NOTES.md` for rollback.
