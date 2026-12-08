@@ -4,7 +4,7 @@ Checked 8 December 2026. This static site needs no paid backend or AI subscripti
 
 ## GitHub Pages — recommended
 
-The live repository is `mimran34250-ai/mimran.github.io`; its GitHub Pages source is **GitHub Actions**. The successful `Publish portfolio to GitHub Pages` run published commit `7628b8d99e06952bbee5256a8e3bdb5e6b6630f9` at https://mimran34250-ai.github.io/mimran.github.io/. Because the account is `mimran34250-ai` and the repository is `mimran.github.io`, this is a project site and its address includes `/mimran.github.io/`. GitHub Pages availability and limits are documented [here](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+The live repository is `mimran-portfolio/mimran.github.io`; its GitHub Pages source is **GitHub Actions**. After the account rename, the successful `Publish portfolio to GitHub Pages` run published the site at https://mimran-portfolio.github.io/mimran.github.io/. Because the account is `mimran-portfolio` and the repository is `mimran.github.io`, this is a project site and its address includes `/mimran.github.io/`. GitHub Pages availability and limits are documented [here](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
 For updates, edit the source and run **Actions → Publish portfolio to GitHub Pages → Run workflow** again. The workflow is manual by design.
 
