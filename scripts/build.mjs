@@ -11,7 +11,7 @@ const release=process.env.PUBLIC_RELEASE==='1';
 const origin=process.env.SITE_URL?.replace(/\/$/,'')||'';
 if(release&&!/^https:\/\/[^/]+$/.test(origin)) throw new Error('Public release requires an approved HTTPS SITE_URL.');
 const base=(process.env.BASE_PATH||'').replace(/\/$/,'');
-if(base&&!/^\/(?:[a-zA-Z0-9_-]+\/?)+$/.test(base))throw new Error('BASE_PATH must be a safe path such as /portfolio.');
+if(base&&(!/^\/(?:[a-zA-Z0-9._-]+\/?)+$/.test(base)||base.split('/').some(part=>part==='.'||part==='..')))throw new Error('BASE_PATH must be a safe path such as /portfolio or /project.name.');
 const siteRoot=origin+base;
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const categories=['All work','Web & ecommerce','Performance marketing','Brand identity','Creative strategy','Social & content','Research & planning','Editorial'];
