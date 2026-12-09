@@ -25,4 +25,3 @@ The connected Sites tools offer a separate hosting workflow. This project has no
 ## Verify the real deployment
 
 On the live site, direct case URLs, search, gallery loading, contact links and the deployed By RAYA page were checked after publishing. For future changes, also check mobile layout and social previews; confirm the sitemap and canonical links use the active domain. The successful Actions run is the deployment record.
-

@@ -30,4 +30,3 @@ Publication does not independently establish permissions for selected client mat
 5. Verify direct case links, search, gallery assets, contact destinations, robots and canonical URLs on that actual host.
 
 For local source rollback, the recovered v2 snapshot is retained in this workspace's private backup and commit `6eb7420`. Restore into a separate directory; do not reset over uncommitted work. The published site can be rolled back by rerunning the workflow from a prior reviewed commit or reverting the repository to its prior published source.
-

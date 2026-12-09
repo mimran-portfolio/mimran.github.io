@@ -42,3 +42,8 @@ The owner directed public release on GitHub Pages on 8 December 2026. The live s
 
 For updates, edit the project and run `.github/workflows/pages.yml` manually. GitHub Pages uses the **GitHub Actions** source and publishes the project path `/mimran.github.io`. See `HOSTING.md` for the recorded setup and `RELEASE-NOTES.md` for rollback.
 
+## Case-study evidence update — 9 December 2026
+
+The selected evidence now appears immediately beneath the cover on all 17 case pages, before the case narrative. The galleries combine supplied creative, selected pages from strategy and audit documents, source-derived planning diagrams, dated account snapshots and the newsroom case-study excerpt. Captions mark proposals and recommendations as such and avoid claiming execution, attribution or results beyond what each source establishes. The Mumtaz, NAYAB, Clazona and NumNumm visuals are concise summaries derived from the supplied source files.
+
+The public build now includes these selected image assets. The full source documents, private review dossier, raw lead data, budgets and source archives remain outside the website repository. The publication reflects the owner’s instruction; client permissions, third-party rights and underlying outcome claims have not been independently verified. `npm run test:deployment` checks that public case pages reference their supplied evidence, that explicitly review-only assets stay excluded, and that the galleries precede the narrative.

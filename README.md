@@ -55,3 +55,6 @@ See `checks.json`, `deployment-checks.json` and the separate QA report for perfo
 
 See `RELEASE-NOTES.md` for recovery, publication and rollback, and `MOTION-AND-DESIGN.md` for the interaction inventory and fallbacks.
 
+## Case-study evidence
+
+The 17 selected case pages now lead with galleries beneath each cover. They show supplied creative, selected strategy and audit pages, source-derived planning visuals, account snapshots and newsroom case-study material. Captions distinguish delivered work from proposals and explain what a screenshot does and does not prove. The site does not claim results that the supplied evidence cannot verify. See PROOF-REVIEW.md for the evidence map and publication notes.

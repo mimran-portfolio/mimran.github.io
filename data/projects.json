@@ -373,7 +373,24 @@
     "coverLine": "The product. The promise. The reason to choose.",
     "sourcesVerified": true,
     "useTypeCover": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/orka/strategy-account-structure.png",
+        "width": 1920,
+        "height": 1080,
+        "alt": "ORKA Furniture strategy slide showing prospecting, retargeting and scaling campaign roles.",
+        "caption": "Proposed campaign structure — a planning artifact, not a live-account capture.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/orka/creative-testing-framework.png",
+        "width": 1920,
+        "height": 1080,
+        "alt": "ORKA Furniture strategy slide showing staged creative signals and purchase evaluation.",
+        "caption": "Proposed creative-testing framework — the thresholds are strategy inputs, not validated results.",
+        "layout": "slide"
+      }
+    ],
     "snippets": [
       {
         "title": "A makeshift workspace",
@@ -386,7 +403,10 @@
         "text": "Forty tabs. Three weeks. Still no chair."
       }
     ],
-    "evidenceNote": "The strategy deck and creative package credit Muhammad Imran. Client approval, implementation and performance are not established. Competitor advertisements in the research file are reference material and are not presented as his creative work."
+    "evidenceNote": "The strategy deck and creative package credit Muhammad Imran. Client approval, implementation and performance are not established. Competitor advertisements in the research file are reference material and are not presented as his creative work.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Campaign architecture & test design",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "little-family",
@@ -509,7 +529,16 @@
     "coverLine": "From a thoughtful product to a clearer path to order.",
     "sourcesVerified": true,
     "useTypeCover": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/nayab/order-tracking-framework.svg",
+        "width": 1600,
+        "height": 1000,
+        "alt": "NAYAB proposed order record and four customer update moments from the growth implementation plan.",
+        "caption": "Proposed order workflow — the source plan does not establish that the process was adopted.",
+        "layout": "slide"
+      }
+    ],
     "snippets": [
       {
         "title": "The proposed order journey",
@@ -522,7 +551,10 @@
         "text": "Build the next growth test around the capacity to deliver it well."
       }
     ],
-    "evidenceNote": "The research source names Muhammad Imran. The implementation plan remains a proposal based on owner-supplied estimates; it is not evidence of executed operational changes. Specific contribution scope and client permission remain subject to owner review."
+    "evidenceNote": "The research source names Muhammad Imran. The implementation plan remains a proposal based on owner-supplied estimates; it is not evidence of executed operational changes. Specific contribution scope and client permission remain subject to owner review.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Order and production planning",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "root-remedy",
@@ -675,7 +707,24 @@
     "coverLine": "One business. Two markets. Different routes to trust.",
     "sourcesVerified": true,
     "useTypeCover": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/kurtlar/90-day-roadmap.png",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Kurtlar proposed three-month roadmap from foundation to pipeline.",
+        "caption": "90-day roadmap — proposed milestones and expected results, not a record of execution.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/kurtlar/international-content-pillars.png",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Kurtlar international strategy slide showing eight proposed content pillars and their monthly mix.",
+        "caption": "International content pillars — a proposed publishing mix, not a record of published posts.",
+        "layout": "slide"
+      }
+    ],
     "snippets": [
       {
         "title": "Pakistan track",
@@ -688,7 +737,10 @@
         "text": "Professional visibility → relevant case study → discovery call → scoped proposal."
       }
     ],
-    "evidenceNote": "Both source decks name Muhammad Imran and are marked confidential. This limited summary excludes pricing, budgets, personal recipient details and internal business diagnoses. Public use requires owner and client clearance; no launched campaign is claimed."
+    "evidenceNote": "Both source decks name Muhammad Imran and are marked confidential. This limited summary excludes pricing, budgets, personal recipient details and internal business diagnoses. Public use requires owner and client clearance; no launched campaign is claimed.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Two-market strategy artifacts",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "mumtaz-skin",
@@ -733,7 +785,16 @@
     ],
     "coverLine": "Clarity before persuasion. Evidence before claims.",
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/mumtaz-skin/cro-priority-summary.svg",
+        "width": 1600,
+        "height": 1000,
+        "alt": "Selected recommendations from the Mumtaz Skin CRO audit, organized by priority.",
+        "caption": "Selected recommendations from the source audit — implementation and conversion impact are not evidenced.",
+        "layout": "slide"
+      }
+    ],
     "useTypeCover": true,
     "snippets": [
       {
@@ -749,7 +810,10 @@
         "context": "The portfolio describes the audit process, without reproducing product-health claims or allegations about third parties."
       }
     ],
-    "evidenceNote": "Prepared by Muhammad Imran is explicit in Mumtaz_Page_Optimization_Final_v2.docx. The source is a dated audit; this is not a fresh verification of the current live website. Medical/product-efficacy claims, commercial prices and accusations about third-party content are omitted."
+    "evidenceNote": "Prepared by Muhammad Imran is explicit in Mumtaz_Page_Optimization_Final_v2.docx. The source is a dated audit; this is not a fresh verification of the current live website. Medical/product-efficacy claims, commercial prices and accusations about third-party content are omitted.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "CRO recommendations",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "clazona",
@@ -789,7 +853,16 @@
     ],
     "coverLine": "Product proof, shade choice and creative production planning.",
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/clazona/eight-reel-concept-slate.svg",
+        "width": 1600,
+        "height": 1000,
+        "alt": "Eight Clazona Beauty reel concepts with proposed durations and production effort.",
+        "caption": "Production-planning concepts from the source playbook — filming and publication are not evidenced.",
+        "layout": "slide"
+      }
+    ],
     "evidenceNote": "The supplied materials establish the project deliverables. Exact individual attribution and client permission to display the work remain under review.",
     "snippets": [
       {
@@ -802,7 +875,11 @@
         "label": "Proposed reel concept",
         "text": "The same two swatches filmed under neutral and warm lighting, with camera settings held consistent."
       }
-    ]
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Eight-reel creative slate",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "useTypeCover": true
   },
   {
     "slug": "momsa",
@@ -895,7 +972,16 @@
     ],
     "coverLine": "From category research to parent-facing creative concepts.",
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/numnumm/research-to-concept-matrix.svg",
+        "width": 1600,
+        "height": 1000,
+        "alt": "Five NumNumm prelaunch ad concepts and their intended viewer responses.",
+        "caption": "Prelaunch concepts informed by credited team research — production and testing are not evidenced.",
+        "layout": "slide"
+      }
+    ],
     "evidenceNote": "The international category study is credited to Kainat Khan. It is a research input to this case, not a claim of sole authorship by Muhammad Imran. Individual contribution and publication permission remain under review.",
     "snippets": [
       {
@@ -908,7 +994,11 @@
         "label": "Proposed carousel premise",
         "text": "A parent sees a meal box assembled one choice at a time before the launch-list invitation."
       }
-    ]
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Research-to-concept board",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "useTypeCover": true
   },
   {
     "slug": "digitale-ventures",
@@ -996,7 +1086,21 @@
     ],
     "coverLine": "Company content. Founder voice. A coherent organic presence.",
     "sourcesVerified": true,
-    "media": []
+    "media": [
+      {
+        "src": "/assets/ik-group/linkedin-company-post.jpg",
+        "width": 1100,
+        "height": 778,
+        "alt": "IK Group company-page case-study capture with profile information and a branded post example.",
+        "caption": "LinkedIn company-page and post snapshot from the supplied case study; no growth uplift is claimed.",
+        "layout": "capture"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Company-page work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "This is a dated case-study capture, not a live LinkedIn export. The snapshot does not establish audience growth caused by the work; client display clearance remains open.",
+    "useTypeCover": true
   },
   {
     "slug": "woodworth",
@@ -1036,7 +1140,21 @@
     ],
     "coverLine": "From product discovery to a considered enquiry.",
     "sourcesVerified": true,
-    "media": []
+    "media": [
+      {
+        "src": "/assets/woodworth/instagram-profile-structure.jpg",
+        "width": 1100,
+        "height": 778,
+        "alt": "WoodWorth case-study capture showing an Instagram profile, category highlights and furniture imagery.",
+        "caption": "Instagram profile snapshot from the supplied case study; sales and follower growth are not attributed to this image.",
+        "layout": "capture"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Instagram channel work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "This is a supplied case-study screenshot, not a live account export. The visible profile totals are a snapshot, not an outcome claim; client display clearance remains open.",
+    "useTypeCover": true
   },
   {
     "slug": "tmg",
@@ -1072,7 +1190,21 @@
     ],
     "coverLine": "Show the space. Tell the story. Start the conversation.",
     "sourcesVerified": true,
-    "media": []
+    "media": [
+      {
+        "src": "/assets/tmg/business-suite-workspace.jpg",
+        "width": 1100,
+        "height": 778,
+        "alt": "TMG case-study capture showing the Meta Business Suite workspace.",
+        "caption": "Meta Business Suite snapshot from the supplied case study; it does not establish enquiry or sales results.",
+        "layout": "capture"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Channel-management work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "This is a supplied case-study screenshot, not a live account export. Lead outcomes are not established by the image; client display clearance remains open.",
+    "useTypeCover": true
   },
   {
     "slug": "dunya-news",
@@ -1107,7 +1239,21 @@
     "kind": "experience",
     "coverLine": "An introduction to the pace and detail of newsroom publishing.",
     "sourcesVerified": true,
-    "media": [],
-    "period": "September 2025 – January 2026 (source-reported)"
+    "media": [
+      {
+        "src": "/assets/dunya-news/newsroom-experience.jpg",
+        "width": 1100,
+        "height": 778,
+        "alt": "Dunya News internship case-study page describing newsroom pace, short-form writing and multi-platform publishing.",
+        "caption": "Internship case-study excerpt. The source does not attribute individual newsroom posts, so no personal output is claimed.",
+        "layout": "capture"
+      }
+    ],
+    "period": "September 2025 – January 2026 (source-reported)",
+    "useTypeCover": true,
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryIntro": "A source-page excerpt documents the role and newsroom learning; no individually attributed published story is presented.",
+    "galleryTitle": "Newsroom work in context",
+    "evidenceNote": "The supplied case study documents a digital-media internship and newsroom learning. It does not establish sole attribution for specific published newsroom output."
   }
 ]

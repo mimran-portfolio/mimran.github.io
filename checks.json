@@ -7,8 +7,8 @@
     },
     {
       "file": "enhancements.css",
-      "bytes": 14091,
-      "gzipBytes": 4097
+      "bytes": 15023,
+      "gzipBytes": 4326
     },
     {
       "file": "studio.css",
@@ -21,11 +21,11 @@
       "gzipBytes": 7814
     }
   ],
-  "totalCssGzipBytes": 16050,
+  "totalCssGzipBytes": 16279,
   "basePath": "",
   "htmlPages": 24,
-  "localReferencesChecked": 734,
-  "imageElements": 59,
+  "localReferencesChecked": 758,
+  "imageElements": 71,
   "totalWebpBytes": 2891812,
   "javascriptBytes": 62980,
   "javascriptGzipBytes": 21795,

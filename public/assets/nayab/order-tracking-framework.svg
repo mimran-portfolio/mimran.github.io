@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">NAYAB order tracking and customer update workflow</title><desc id="desc">A proposed order record and four customer update moments from the growth implementation plan.</desc>
+<rect width="1600" height="1000" fill="#f6f5f1"/>
+<text x="82" y="78" fill="#526bd5" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">NAYAB  /  GROWTH IMPLEMENTATION PLAN</text>
+<text x="82" y="145" fill="#202124" font-family="Arial,sans-serif" font-size="52" font-weight="700">Give every order a clear next step.</text>
+<text x="82" y="190" fill="#626772" font-family="Arial,sans-serif" font-size="23">A proposed workflow built around useful records, capacity and clear customer updates.</text>
+<g font-family="Arial,sans-serif">
+<rect x="82" y="238" width="850" height="544" rx="22" fill="#fff" stroke="#deded9" stroke-width="2"/>
+<text x="124" y="294" fill="#273a89" font-size="16" font-weight="700" letter-spacing="3">01  /  RECORD THE ORDER</text>
+<text x="124" y="342" fill="#202124" font-size="30" font-weight="700">One shared record. One useful baseline.</text>
+<text x="124" y="384" fill="#626772" font-size="19">Capture the details needed to plan, price and follow through.</text>
+<g fill="#eaf0ff">
+<rect x="124" y="422" width="350" height="76" rx="12"/><rect x="500" y="422" width="388" height="76" rx="12"/>
+<rect x="124" y="514" width="350" height="76" rx="12"/><rect x="500" y="514" width="388" height="76" rx="12"/>
+<rect x="124" y="606" width="350" height="76" rx="12"/><rect x="500" y="606" width="388" height="76" rx="12"/>
+</g>
+<g fill="#273a89" font-size="21" font-weight="700">
+<text x="150" y="469">Order source + product</text><text x="526" y="469">Order type + agreed price</text>
+<text x="150" y="561">Material cost + hours</text><text x="526" y="561">Promised + delivery date</text>
+<text x="150" y="653">Chat that became an order</text><text x="526" y="653">Reason a quote was lost</text>
+</g>
+<rect x="964" y="238" width="554" height="544" rx="22" fill="#202124"/>
+<text x="1008" y="294" fill="#b8c6ff" font-size="16" font-weight="700" letter-spacing="3">02  /  KEEP THE CUSTOMER INFORMED</text>
+<text x="1008" y="342" fill="#fff" font-size="29" font-weight="700">Four simple updates.</text>
+<line x1="1032" y1="404" x2="1032" y2="704" stroke="#7585c9" stroke-width="3"/>
+<g>
+<circle cx="1032" cy="418" r="18" fill="#526bd5"/><text x="1032" y="425" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">1</text><text x="1072" y="426" fill="#fff" font-size="23" font-weight="700">Confirmed</text>
+<circle cx="1032" cy="510" r="18" fill="#526bd5"/><text x="1032" y="517" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">2</text><text x="1072" y="518" fill="#fff" font-size="23" font-weight="700">In production</text>
+<circle cx="1032" cy="602" r="18" fill="#526bd5"/><text x="1032" y="609" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">3</text><text x="1072" y="610" fill="#fff" font-size="23" font-weight="700">Dispatched + tracking</text>
+<circle cx="1032" cy="694" r="18" fill="#526bd5"/><text x="1032" y="701" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">4</text><text x="1072" y="702" fill="#fff" font-size="23" font-weight="700">Delivered</text>
+</g>
+</g>
+<line x1="82" y1="846" x2="1518" y2="846" stroke="#d9d9d4" stroke-width="2"/>
+<text x="82" y="894" fill="#273a89" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">PLAN ARTIFACT  /  PROPOSED PROCESS</text>
+<text x="1518" y="894" text-anchor="end" fill="#626772" font-family="Arial,sans-serif" font-size="18">Adoption and operating results are not evidenced.</text>
+</svg>
